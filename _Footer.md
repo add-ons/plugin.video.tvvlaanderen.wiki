@@ -1,0 +1,1 @@
+Deze add-on wordt niet ondersteund door TV Vlaanderen, en wordt aangeboden 'as is', zonder enige garantie. TV Vlaanderen is een merk van Canal+ Luxembourg S. à r.l.
