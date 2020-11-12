@@ -1,13 +1,3 @@
-### Installatie vanuit de Kodi repository
-
-> Deze addon staat momenteel nog niet de repository van Kodi zelf, je moet deze voorlopig nog handmatig installeren en updaten.
-
-Dit is de aanbevolen manier om de Add-on te installeren omdat op deze manier Kodi de Add-on automatisch kan updaten als er een nieuwe versie is.
-
-1. Ga naar **Instellingen** > **Addons** > **Installeer van repository** en kies voor **Kodi Add-on repository**.
-1. Ga naar **Video add-ons** and kies **TV Vlaanderen**.
-1. Selecteer **Installeer** in het Addon information scherm en volg de instructies.
-
 ### Handmatige installatie
 
 Je kan kiezen tussen de [laatste release](https://github.com/add-ons/plugin.video.tvvlaanderen/releases), of een [development zip](https://github.com/add-ons/plugin.video.tvvlaanderen/archive/master.zip) voor de allerlaatste aanpassingen.
