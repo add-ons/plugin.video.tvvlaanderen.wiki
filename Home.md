@@ -18,8 +18,3 @@ De volgende features worden ondersteund:
 * Replay TV, bekijk een programma tot 7 dagen terug (niet voor alle zenders)
 * Doorzoeken van alle programma's
 * Integratie met [IPTV Manager](https://github.com/add-ons/service.iptv.manager)
-
-## Disclaimer
-
-Deze add-on wordt niet ondersteund door TV Vlaanderen, en wordt aangeboden 'as is', zonder enige garantie.
-TV Vlaanderen is een merk van Canal+ Luxembourg S. à r.l.
